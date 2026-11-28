@@ -25,6 +25,9 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
     private boolean alertaMostrada = false;
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Ventana2Tratamiento.class.getName());
     private Clip sound;
+    private Clip soundAlerta;
+    private Clip soundRejillas;
+    private Clip soundSedimentador;
 
     public Ventana2Tratamiento() {
         this(10.0, 220.0, 200.0, 400.0, "Normal");
@@ -46,7 +49,8 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
         this.estadoPlanta = (estadoPlanta != null && !estadoPlanta.isEmpty()) ? estadoPlanta : "Normal";
 
         initComponents();
-
+        
+        cargarSonidos();
         this.setTitle("AquaGestion_PTAR - Etapa 2: Tratamiento Primario");
         this.getRootPane().setDefaultButton(btnSiguiente);
         this.setSize(720, 560);
@@ -266,33 +270,47 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void reproducirAlerta() {
+   private Clip cargarClip(String ruta) {
         try {
-            sound = AudioSystem.getClip();
-            sound.open(AudioSystem.getAudioInputStream(
-                    new BufferedInputStream(getClass().getResourceAsStream("/ventanasproyecto/sonidos/alerta.wav"))
+            Clip clip = AudioSystem.getClip();
+            clip.open(AudioSystem.getAudioInputStream(
+                    new BufferedInputStream(getClass().getResourceAsStream(ruta))
             ));
-            sound.start();
+            return clip;
         } catch (LineUnavailableException | UnsupportedAudioFileException | IOException ex) {
             logger.log(java.util.logging.Level.SEVERE, null, ex);
+            return null;
         }
     }
+
+    private void cargarSonidos() {
+        soundAlerta = cargarClip("/ventanasproyecto/sonidos/alerta.wav");
+        soundRejillas = cargarClip("/ventanasproyecto/sonidos/rejillas.wav");
+        soundSedimentador = cargarClip("/ventanasproyecto/sonidos/sedimentador.wav");
+    }
+
+    private void tocarClip(Clip clip) {
+        if (clip != null) {
+            if (clip.isRunning()) {
+                clip.stop();
+            }
+            clip.setFramePosition(0);
+            clip.start();
+        }
+    }
+
+    private void reproducirAlerta() {
+        tocarClip(soundAlerta);
+    }
+
     private void reproducirSonido(String ruta) {
-        try {
-            if (sound != null && sound.isRunning()) {
-                sound.stop();
-                sound.close();
-            }
-            java.io.InputStream audioSrc = getClass().getResourceAsStream(ruta);
-            if (audioSrc != null) {
-                sound = AudioSystem.getClip();
-                sound.open(AudioSystem.getAudioInputStream(new BufferedInputStream(audioSrc)));
-                sound.start();
-            }
-        } catch (LineUnavailableException | UnsupportedAudioFileException | IOException ex) {
-            logger.log(java.util.logging.Level.SEVERE, null, ex);
+        if (ruta.contains("rejillas")) {
+            tocarClip(soundRejillas);
+        } else if (ruta.contains("sedimentador")) {
+            tocarClip(soundSedimentador);
         }
     }
+    
 
     private procesos.FiltroPrimario calcularFiltroActual(boolean permitirPopup) {
         double[] eficiencias = {0.70, 0.85, 0.50}; 
@@ -405,10 +423,13 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
     }//GEN-LAST:event_btnSiguienteActionPerformed
 
     private void rbRejillasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_rbRejillasActionPerformed
-       alertaMostrada = false;
+      alertaMostrada = false;
         actualizarSimulacion(true);
-        if (!alertaMostrada) {
+        
+        if (rbRejillas.isSelected()) {
             reproducirSonido("/ventanasproyecto/sonidos/rejillas.wav");
+        } else if (rbSedimentador.isSelected()) {
+            reproducirSonido("/ventanasproyecto/sonidos/sedimentador.wav");
         }
     }//GEN-LAST:event_rbRejillasActionPerformed
 
