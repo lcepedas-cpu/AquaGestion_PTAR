@@ -58,21 +58,21 @@ public class Ventana0 extends javax.swing.JFrame {
         btn_salir = new javax.swing.JButton();
         btn_iniciar = new javax.swing.JButton();
         Tren = new javax.swing.JPanel();
-        jLabel4 = new javax.swing.JLabel();
-        jLabel5 = new javax.swing.JLabel();
-        jLabel6 = new javax.swing.JLabel();
-        jLabel7 = new javax.swing.JLabel();
-        jLabel3 = new javax.swing.JLabel();
+        txt_primario = new javax.swing.JLabel();
+        txt_secundario = new javax.swing.JLabel();
+        txt_clarificación = new javax.swing.JLabel();
+        txt_evaluación = new javax.swing.JLabel();
+        txt_captación = new javax.swing.JLabel();
         parametros = new javax.swing.JPanel();
         jLabel8 = new javax.swing.JLabel();
         escenarios = new javax.swing.JPanel();
-        jLabel9 = new javax.swing.JLabel();
+        txt_Descipción_Escenarios = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         txt_titulo.setFont(new java.awt.Font("Segoe UI Black", 1, 24)); // NOI18N
         txt_titulo.setForeground(new java.awt.Color(0, 102, 102));
-        txt_titulo.setText("AquaGestion_PTAR");
+        txt_titulo.setText("Bienvenido a AquaGestion_PTAR");
 
         txt_subtitulo.setFont(new java.awt.Font("Segoe UI", 3, 12)); // NOI18N
         txt_subtitulo.setText("Simulador de Operación y Cumplimiento Normativo (Res. 0631 de 2015)");
@@ -85,20 +85,20 @@ public class Ventana0 extends javax.swing.JFrame {
 
         Tren.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Tren Simulación", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Segoe UI Black", 0, 13), new java.awt.Color(0, 102, 102))); // NOI18N
 
-        jLabel4.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
-        jLabel4.setText("2. Primario");
+        txt_primario.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        txt_primario.setText("2. Primario");
 
-        jLabel5.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
-        jLabel5.setText("3. Secundario");
+        txt_secundario.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        txt_secundario.setText("3. Secundario");
 
-        jLabel6.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
-        jLabel6.setText("4. Clarificación");
+        txt_clarificación.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        txt_clarificación.setText("4. Clarificación");
 
-        jLabel7.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
-        jLabel7.setText("5.Evaluación");
+        txt_evaluación.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        txt_evaluación.setText("5.Evaluación");
 
-        jLabel3.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
-        jLabel3.setText("1. Captación");
+        txt_captación.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        txt_captación.setText("1. Captación");
 
         javax.swing.GroupLayout TrenLayout = new javax.swing.GroupLayout(Tren);
         Tren.setLayout(TrenLayout);
@@ -106,15 +106,15 @@ public class Ventana0 extends javax.swing.JFrame {
             TrenLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(TrenLayout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(txt_captación, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
-                .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 103, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(txt_primario, javax.swing.GroupLayout.PREFERRED_SIZE, 103, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(23, 23, 23)
-                .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(txt_secundario, javax.swing.GroupLayout.PREFERRED_SIZE, 87, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(33, 33, 33)
-                .addComponent(jLabel6, javax.swing.GroupLayout.PREFERRED_SIZE, 105, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(txt_clarificación, javax.swing.GroupLayout.PREFERRED_SIZE, 105, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 41, Short.MAX_VALUE)
-                .addComponent(jLabel7, javax.swing.GroupLayout.PREFERRED_SIZE, 114, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(txt_evaluación, javax.swing.GroupLayout.PREFERRED_SIZE, 114, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap())
         );
         TrenLayout.setVerticalGroup(
@@ -122,11 +122,11 @@ public class Ventana0 extends javax.swing.JFrame {
             .addGroup(TrenLayout.createSequentialGroup()
                 .addGap(30, 30, 30)
                 .addGroup(TrenLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel6, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel7)
-                    .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 24, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(txt_captación, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(txt_primario, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(txt_clarificación, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(txt_evaluación)
+                    .addComponent(txt_secundario, javax.swing.GroupLayout.PREFERRED_SIZE, 24, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap(35, Short.MAX_VALUE))
         );
 
@@ -153,7 +153,7 @@ public class Ventana0 extends javax.swing.JFrame {
 
         escenarios.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Escenarios Operativos", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Segoe UI Black", 0, 13), new java.awt.Color(0, 102, 102))); // NOI18N
 
-        jLabel9.setText("<html>• Operación Normal (régimen estándar)<br>• Sobrecarga por Lluvia <br>• Falla Operativa <br>• Alertas sonoras y visuales en vivo</html>");
+        txt_Descipción_Escenarios.setText("<html>• Operación Normal (régimen estándar)<br>• Sobrecarga por Lluvia <br>• Falla Operativa <br></html>");
 
         javax.swing.GroupLayout escenariosLayout = new javax.swing.GroupLayout(escenarios);
         escenarios.setLayout(escenariosLayout);
@@ -161,14 +161,14 @@ public class Ventana0 extends javax.swing.JFrame {
             escenariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, escenariosLayout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(jLabel9, javax.swing.GroupLayout.PREFERRED_SIZE, 238, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(txt_Descipción_Escenarios, javax.swing.GroupLayout.PREFERRED_SIZE, 238, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap())
         );
         escenariosLayout.setVerticalGroup(
             escenariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(escenariosLayout.createSequentialGroup()
                 .addGap(17, 17, 17)
-                .addComponent(jLabel9, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(txt_Descipción_Escenarios, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(19, Short.MAX_VALUE))
         );
 
@@ -181,9 +181,6 @@ public class Ventana0 extends javax.swing.JFrame {
                     .addGroup(layout.createSequentialGroup()
                         .addGap(33, 33, 33)
                         .addComponent(Tren, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(170, 170, 170)
-                        .addComponent(txt_titulo, javax.swing.GroupLayout.PREFERRED_SIZE, 305, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(115, 115, 115)
                         .addComponent(txt_subtitulo, javax.swing.GroupLayout.PREFERRED_SIZE, 446, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -200,7 +197,10 @@ public class Ventana0 extends javax.swing.JFrame {
                         .addComponent(btn_salir))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(286, 286, 286)
-                        .addComponent(btn_iniciar, javax.swing.GroupLayout.PREFERRED_SIZE, 113, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addComponent(btn_iniciar, javax.swing.GroupLayout.PREFERRED_SIZE, 113, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(151, 151, 151)
+                        .addComponent(txt_titulo, javax.swing.GroupLayout.PREFERRED_SIZE, 439, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
@@ -266,14 +266,14 @@ public class Ventana0 extends javax.swing.JFrame {
     private javax.swing.JButton btn_iniciar;
     private javax.swing.JButton btn_salir;
     private javax.swing.JPanel escenarios;
-    private javax.swing.JLabel jLabel3;
-    private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
-    private javax.swing.JLabel jLabel6;
-    private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
-    private javax.swing.JLabel jLabel9;
     private javax.swing.JPanel parametros;
+    private javax.swing.JLabel txt_Descipción_Escenarios;
+    private javax.swing.JLabel txt_captación;
+    private javax.swing.JLabel txt_clarificación;
+    private javax.swing.JLabel txt_evaluación;
+    private javax.swing.JLabel txt_primario;
+    private javax.swing.JLabel txt_secundario;
     private javax.swing.JLabel txt_subtitulo;
     private javax.swing.JLabel txt_titulo;
     // End of variables declaration//GEN-END:variables

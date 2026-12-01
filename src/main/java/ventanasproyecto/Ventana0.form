@@ -30,10 +30,6 @@
                       <Component id="Tren" min="-2" max="-2" attributes="0"/>
                   </Group>
                   <Group type="102" alignment="0" attributes="0">
-                      <EmptySpace min="-2" pref="170" max="-2" attributes="0"/>
-                      <Component id="txt_titulo" min="-2" pref="305" max="-2" attributes="0"/>
-                  </Group>
-                  <Group type="102" alignment="0" attributes="0">
                       <EmptySpace min="-2" pref="115" max="-2" attributes="0"/>
                       <Component id="txt_subtitulo" min="-2" pref="446" max="-2" attributes="0"/>
                   </Group>
@@ -55,6 +51,10 @@
                   <Group type="102" alignment="0" attributes="0">
                       <EmptySpace min="-2" pref="286" max="-2" attributes="0"/>
                       <Component id="btn_iniciar" min="-2" pref="113" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="151" max="-2" attributes="0"/>
+                      <Component id="txt_titulo" min="-2" pref="439" max="-2" attributes="0"/>
                   </Group>
               </Group>
               <EmptySpace max="32767" attributes="0"/>
@@ -93,7 +93,7 @@
         <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
           <Color blue="66" green="66" red="0" type="rgb"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="AquaGestion_PTAR"/>
+        <Property name="text" type="java.lang.String" value="Bienvenido a AquaGestion_PTAR"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="txt_subtitulo">
@@ -137,15 +137,15 @@
           <Group type="103" groupAlignment="0" attributes="0">
               <Group type="102" alignment="0" attributes="0">
                   <EmptySpace max="-2" attributes="0"/>
-                  <Component id="jLabel3" min="-2" pref="98" max="-2" attributes="0"/>
+                  <Component id="txt_captación" min="-2" pref="98" max="-2" attributes="0"/>
                   <EmptySpace type="separate" max="-2" attributes="0"/>
-                  <Component id="jLabel4" min="-2" pref="103" max="-2" attributes="0"/>
+                  <Component id="txt_primario" min="-2" pref="103" max="-2" attributes="0"/>
                   <EmptySpace min="-2" pref="23" max="-2" attributes="0"/>
-                  <Component id="jLabel5" min="-2" pref="87" max="-2" attributes="0"/>
+                  <Component id="txt_secundario" min="-2" pref="87" max="-2" attributes="0"/>
                   <EmptySpace min="-2" pref="33" max="-2" attributes="0"/>
-                  <Component id="jLabel6" min="-2" pref="105" max="-2" attributes="0"/>
+                  <Component id="txt_clarificación" min="-2" pref="105" max="-2" attributes="0"/>
                   <EmptySpace pref="41" max="32767" attributes="0"/>
-                  <Component id="jLabel7" min="-2" pref="114" max="-2" attributes="0"/>
+                  <Component id="txt_evaluación" min="-2" pref="114" max="-2" attributes="0"/>
                   <EmptySpace max="-2" attributes="0"/>
               </Group>
           </Group>
@@ -155,11 +155,11 @@
               <Group type="102" alignment="0" attributes="0">
                   <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
                   <Group type="103" groupAlignment="3" attributes="0">
-                      <Component id="jLabel3" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
-                      <Component id="jLabel4" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
-                      <Component id="jLabel6" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
-                      <Component id="jLabel7" alignment="3" min="-2" max="-2" attributes="0"/>
-                      <Component id="jLabel5" alignment="3" min="-2" pref="24" max="-2" attributes="0"/>
+                      <Component id="txt_captación" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
+                      <Component id="txt_primario" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
+                      <Component id="txt_clarificación" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
+                      <Component id="txt_evaluación" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="txt_secundario" alignment="3" min="-2" pref="24" max="-2" attributes="0"/>
                   </Group>
                   <EmptySpace pref="35" max="32767" attributes="0"/>
               </Group>
@@ -167,7 +167,7 @@
         </DimensionLayout>
       </Layout>
       <SubComponents>
-        <Component class="javax.swing.JLabel" name="jLabel4">
+        <Component class="javax.swing.JLabel" name="txt_primario">
           <Properties>
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI Black" size="12" style="0"/>
@@ -175,7 +175,7 @@
             <Property name="text" type="java.lang.String" value="2. Primario"/>
           </Properties>
         </Component>
-        <Component class="javax.swing.JLabel" name="jLabel5">
+        <Component class="javax.swing.JLabel" name="txt_secundario">
           <Properties>
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI Black" size="12" style="0"/>
@@ -183,7 +183,7 @@
             <Property name="text" type="java.lang.String" value="3. Secundario"/>
           </Properties>
         </Component>
-        <Component class="javax.swing.JLabel" name="jLabel6">
+        <Component class="javax.swing.JLabel" name="txt_clarificaci&#xf3;n">
           <Properties>
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI Black" size="12" style="0"/>
@@ -191,7 +191,7 @@
             <Property name="text" type="java.lang.String" value="4. Clarificaci&#xf3;n"/>
           </Properties>
         </Component>
-        <Component class="javax.swing.JLabel" name="jLabel7">
+        <Component class="javax.swing.JLabel" name="txt_evaluaci&#xf3;n">
           <Properties>
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI Black" size="12" style="0"/>
@@ -199,7 +199,7 @@
             <Property name="text" type="java.lang.String" value="5.Evaluaci&#xf3;n"/>
           </Properties>
         </Component>
-        <Component class="javax.swing.JLabel" name="jLabel3">
+        <Component class="javax.swing.JLabel" name="txt_captaci&#xf3;n">
           <Properties>
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI Black" size="12" style="0"/>
@@ -266,7 +266,7 @@
           <Group type="103" groupAlignment="0" attributes="0">
               <Group type="102" alignment="1" attributes="0">
                   <EmptySpace max="32767" attributes="0"/>
-                  <Component id="jLabel9" min="-2" pref="238" max="-2" attributes="0"/>
+                  <Component id="txt_Descipción_Escenarios" min="-2" pref="238" max="-2" attributes="0"/>
                   <EmptySpace max="-2" attributes="0"/>
               </Group>
           </Group>
@@ -275,16 +275,16 @@
           <Group type="103" groupAlignment="0" attributes="0">
               <Group type="102" alignment="0" attributes="0">
                   <EmptySpace min="-2" pref="17" max="-2" attributes="0"/>
-                  <Component id="jLabel9" min="-2" max="-2" attributes="0"/>
+                  <Component id="txt_Descipción_Escenarios" min="-2" max="-2" attributes="0"/>
                   <EmptySpace pref="19" max="32767" attributes="0"/>
               </Group>
           </Group>
         </DimensionLayout>
       </Layout>
       <SubComponents>
-        <Component class="javax.swing.JLabel" name="jLabel9">
+        <Component class="javax.swing.JLabel" name="txt_Descipci&#xf3;n_Escenarios">
           <Properties>
-            <Property name="text" type="java.lang.String" value="&lt;html&gt;&#x2022; Operaci&#xf3;n Normal (r&#xe9;gimen est&#xe1;ndar)&lt;br&gt;&#x2022; Sobrecarga por Lluvia &lt;br&gt;&#x2022; Falla Operativa &lt;br&gt;&#x2022; Alertas sonoras y visuales en vivo&lt;/html&gt;"/>
+            <Property name="text" type="java.lang.String" value="&lt;html&gt;&#x2022; Operaci&#xf3;n Normal (r&#xe9;gimen est&#xe1;ndar)&lt;br&gt;&#x2022; Sobrecarga por Lluvia &lt;br&gt;&#x2022; Falla Operativa &lt;br&gt;&lt;/html&gt;"/>
           </Properties>
         </Component>
       </SubComponents>

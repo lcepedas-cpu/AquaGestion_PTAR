@@ -26,6 +26,7 @@ public class Ventana1Captacion extends javax.swing.JFrame {
     public Ventana1Captacion() {
         initComponents();
         this.setSize(720, 560);
+        this.setTitle("AquaGestion_PTAR: Captación");
         txtResumen.setEditable(false);
         this.setLocationRelativeTo(null);
         procesos.Fondoventana.aplicar(this, "/ventanasproyecto/imagenes/Fondo.jpg");
@@ -299,14 +300,11 @@ public class Ventana1Captacion extends javax.swing.JFrame {
                         javax.swing.JOptionPane.ERROR_MESSAGE);
             }
 
-            ventanasproyecto.Ventana2Tratamiento v2
-                    = new ventanasproyecto.Ventana2Tratamiento(
-                            muestra.getCaudalReal(),
+            ventanasproyecto.Ventana2Tratamiento v2 = new ventanasproyecto.Ventana2Tratamiento(muestra.getCaudalReal(),
                             muestra.getSstInicial(),
                             muestra.getDboInicial(),
                             muestra.getDqoInicial(),
-                            estado
-                    );
+                            estado);
             v2.setLocationRelativeTo(null);
             v2.setVisible(true);
             this.dispose();
@@ -360,8 +358,7 @@ public class Ventana1Captacion extends javax.swing.JFrame {
                 estado = "Falla Operativa";
             }
 
-            procesos.MuestraAgua muestra
-                    = new procesos.MuestraAgua(qBase, fuente, estado);
+            procesos.MuestraAgua muestra = new procesos.MuestraAgua(qBase, fuente, estado);
 
             String textoResumen = String.format(
                     "=== RESUMEN DE CAPTACIÓN ===\n"

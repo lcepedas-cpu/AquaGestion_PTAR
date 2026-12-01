@@ -153,8 +153,8 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
                 .addGap(18, 18, 18)
                 .addComponent(lblQreal)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(lblEstadoplanta, javax.swing.GroupLayout.PREFERRED_SIZE, 297, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(42, 42, 42))
+                .addComponent(lblEstadoplanta, javax.swing.GroupLayout.PREFERRED_SIZE, 333, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -164,7 +164,7 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
                     .addComponent(lblSstInicial)
                     .addComponent(lblQreal)
                     .addComponent(lblEstadoplanta, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap(18, Short.MAX_VALUE))
         );
 
         jPanel3.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Resumen", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Segoe UI Black", 0, 13))); // NOI18N
@@ -246,7 +246,7 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel5)
                     .addComponent(jLabel1))
-                .addGap(30, 30, 30)
+                .addGap(18, 18, 18)
                 .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(jLabel2)
@@ -313,7 +313,14 @@ public class Ventana2Tratamiento extends javax.swing.JFrame {
     
 
     private procesos.FiltroPrimario calcularFiltroActual(boolean permitirPopup) {
-        double[] eficiencias = {0.70, 0.85, 0.50}; 
+        double[] eficiencias = {0.70, 0.85, 0.50};
+        double maxEficiencia = eficiencias[0];
+for (int i = 1; i < eficiencias.length; i++) {
+    if (eficiencias[i] > maxEficiencia) {
+        maxEficiencia = eficiencias[i];
+    }
+}
+lblEstadoplanta.setText("Estado: " + this.estadoPlanta + String.format(" | Ef. máx: %.0f%%", maxEficiencia * 100));
         double ef = rbSedimentador.isSelected() ? eficiencias[1] : eficiencias[0];
         procesos.FiltroPrimario filtro = new procesos.FiltroPrimario(caudalReal, sstInicial, ef);
 
